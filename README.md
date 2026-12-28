@@ -10,8 +10,9 @@ I test AI tools for real workflows — writing, voice, video, and productivity �
 - GitHub: https://github.com/yuxiang612000
 
 ## Recent posts / 最近的帖子
+- 2026-12-27 · From chatbot to agent: the core skill is delegation, not prompting — https://x.com/yuxiang612/status/2137151472785576374
+- 2026-12-26 · Gemini Notebook 实测：关联网、只按上传资料作答并带引用 — https://x.com/yuxiang612/status/2136789633203585381
 - 2026-12-25 · Efficiency tip: ask AI to critique before it rewrites — https://x.com/yuxiang612/status/2136429596329308313
-- 2026-12-24 · What this account does / 这个账号只做一件事：实测 AI 工具 — https://x.com/yuxiang612/status/2136088724609925568
 
 ## How I test / 我的实测原则
 - Real tasks, not demos / 用真实任务测，不看演示稿
