@@ -10,9 +10,9 @@ I test AI tools for real workflows — writing, voice, video, and productivity �
 - GitHub: https://github.com/yuxiang612000
 
 ## Recent posts / 最近的帖子
-- 2026-12-27 · From chatbot to agent: the core skill is delegation, not prompting — https://x.com/yuxiang612/status/2137151472785576374
-- 2026-12-26 · Gemini Notebook 实测：关联网、只按上传资料作答并带引用 — https://x.com/yuxiang612/status/2136789633203585381
-- 2026-12-25 · Efficiency tip: ask AI to critique before it rewrites — https://x.com/yuxiang612/status/2136429596329308313
+- 2026-12-31 · Efficiency tip: New Year's Eve workflow audit — hand your most boring repeated task to AI in January — https://x.com/yuxiang612/status/2138599819056705796
+- 2026-12-30 · 2026 年 AI 工具最大变化不是更聪明，而是开始替你干活；人从提问转向验收 — https://x.com/yuxiang612/status/2138238633760952551
+- 2026-12-29 · Tool test: Napkin AI turns existing text into editable flowcharts, timelines, and comparison charts — https://x.com/yuxiang612/status/2137876361549054072
 
 ## How I test / 我的实测原则
 - Real tasks, not demos / 用真实任务测，不看演示稿
